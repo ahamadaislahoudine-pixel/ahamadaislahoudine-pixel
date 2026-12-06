@@ -18,6 +18,7 @@
 | [Segmentation de clientèle](https://github.com/ahamadaislahoudine-pixel/segmentation-clientele-R) | Règles d'association, 5 segments de clients | R |
 | [Krigeage des précipitations](https://github.com/ahamadaislahoudine-pixel/krigeage-precipitations-suisse) | Géostatistique, 467 stations (Q² = 0,74) | R |
 | [Noyau naïf et k-PPV](https://github.com/ahamadaislahoudine-pixel/classification-noyau-naif-kppv) | Classification de courbes, validation croisée | R |
+| [Mini-GPT codé de zéro](https://github.com/ahamadaislahoudine-pixel/mini-gpt-from-scratch) | Transformer type Llama (RoPE, SwiGLU, AdamW, BPE), 160 tests, génère des histoires | Python |
 
 ### 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/ahamada-islahoudine-979ab328a/) · ahamadaislahoudine@gmail.com
