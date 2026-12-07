@@ -17,6 +17,7 @@ Je recherche un **stage de fin d'études de 6 mois en data science / IA**, à pa
 | [llm-chaines-de-markov](https://github.com/ahamadaislahoudine-pixel/llm-chaines-de-markov) | Un modèle de langage vu comme une chaîne de Markov : convergence, borne de Doeblin, effet de la température |
 | [evaluation-tickets-support](https://github.com/ahamadaislahoudine-pixel/evaluation-tickets-support) | Routage de tickets et contrôle des réponses d'un LLM ; détection d'une fuite de données qui donnait un score parfait |
 | [recherche-procedures-support](https://github.com/ahamadaislahoudine-pixel/recherche-procedures-support) | Moteur de recherche de procédures (TF-IDF, LSA), la brique « retrieval » d'un RAG, évalué en Hit@1 / Hit@3 |
+| [assistant-rag-support](https://github.com/ahamadaislahoudine-pixel/assistant-rag-support) | Assistant RAG complet (TF-IDF + Qwen) : traces auditables, expérience appariée qui sépare erreurs de recherche et de génération |
 
 **Machine learning et analytique client**
 
