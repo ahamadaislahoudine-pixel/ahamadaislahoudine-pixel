@@ -42,6 +42,9 @@ Je recherche un **stage de fin d'études de 6 mois en data science / IA**, à pa
 | Projet | En bref |
 |---|---|
 | [nosql-mongodb-cassandra-redis-neo4j](https://github.com/ahamadaislahoudine-pixel/nosql-mongodb-cassandra-redis-neo4j) | Quatre bases NoSQL lancées avec Docker, scripts commentés et comparaison des modèles de données |
+| [Maintenance prédictive d'un parc automobile](https://github.com/ahamadaislahoudine-pixel/maintenance-predictive-flotte) | fiabilité par modèle et composant, thermique vs électrique, prédiction des pannes et détection d'anomalies sur 32,8 millions de contrôles techniques (Python, SQL, scikit-learn)
+ |
+
 
 ### Outils
 
