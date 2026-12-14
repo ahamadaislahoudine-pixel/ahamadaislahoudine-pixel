@@ -18,6 +18,8 @@ Je recherche un **stage de fin d'études de 6 mois en data science / IA**, à pa
 | [evaluation-tickets-support](https://github.com/ahamadaislahoudine-pixel/evaluation-tickets-support) | Routage de tickets et contrôle des réponses d'un LLM ; détection d'une fuite de données qui donnait un score parfait |
 | [recherche-procedures-support](https://github.com/ahamadaislahoudine-pixel/recherche-procedures-support) | Moteur de recherche de procédures (TF-IDF, LSA), la brique « retrieval » d'un RAG, évalué en Hit@1 / Hit@3 |
 | [assistant-rag-support](https://github.com/ahamadaislahoudine-pixel/assistant-rag-support) | Assistant RAG complet (TF-IDF + Qwen) : traces auditables, expérience appariée qui sépare erreurs de recherche et de génération |
+| [RailNova-valuation-et-s-curisation-d-agents-IA](https://github.com/ahamadaislahoudine-pixel/RailNova-valuation-et-s-curisation-d-agents-IA) | Agent IA qui utilise des outils, encadré par des garde-fous : comparaison de quatre stratégies de décision et vérification de chaque réponse à partir des journaux |
+
 
 **Machine learning et analytique client**
 
